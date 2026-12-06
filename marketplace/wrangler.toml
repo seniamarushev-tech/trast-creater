@@ -1,3 +1,8 @@
 name = "trast-creater"
 main = "worker.js"
 compatibility_date = "2026-12-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "trust-creator-db"
+database_id = "24e54aba-c056-4051-9b09-dabb0bab4ac8"
